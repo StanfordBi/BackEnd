@@ -1,9 +1,5 @@
 # University Registration System - Project Structure
 
-## Project Overview
-
-Successfully restructured the Spring Boot project from a basic demo to a comprehensive university registration system following the requested architecture.
-
 ## Package Structure
 
 ```
